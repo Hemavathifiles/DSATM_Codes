@@ -1,0 +1,20 @@
+package org.tnsif.cap.c2tc.ScannnerClass_BufferClass;
+import java.io.BufferedReader;
+import java.io.FileReader;
+import java.io.IOException;
+public class BufferedReaderDemo {
+
+	public static void main(String[] args) throws IOException
+	{
+		
+		BufferedReader br=new BufferedReader(new FileReader 
+				("C:\\Users\\Admin\\OneDrive\\Desktop\\Java training Notes\\demo.txt"));
+		String data=" ";
+		while((data=br.readLine())!=null)
+		{
+			System.out.println(data);
+		}
+		br.close();
+	}
+
+}
