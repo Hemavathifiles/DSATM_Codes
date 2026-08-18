@@ -39,6 +39,8 @@ public class ComparableDemo {
 		people.add(new Person5 ("Anil",30));
 		people.add(new Person5 ("Baskar",17));
 		
+		System.out.println("Sort by Name");
+		
 		Collections.sort(people);
 		
 		for(Person5 person:people)

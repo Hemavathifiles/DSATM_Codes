@@ -11,7 +11,11 @@ public class LinkedListDemo {
 		fruits.add("Mango");
 		fruits.add("Dragon");
 		
+		System.out.println(fruits);
+		
 		System.out.println("First fruit : "+ fruits.get(0));
+		
+		System.out.println(fruits);
 		
 		fruits.set(1, "Cherry");
 		
@@ -21,9 +25,13 @@ public class LinkedListDemo {
 		
 		System.out.println(fruits);
 		
-		if(fruits.contains("Apple"));
+		if(fruits.contains("Apple"))
 		{
 			System.out.println("Apple is in the list");
+		}
+		else
+		{
+			System.out.println("Apple is not present in the list");
 		}
 		
 		fruits.clear();

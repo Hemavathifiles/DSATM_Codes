@@ -1,27 +1,24 @@
 package org.tnsif.cap.c2tc.StaticDemo;
 
-class StaticBlockDemo
+class Game
 {
-	public void display()
-	{
-		System.out.println("instance block-1");
-	}
+	static int maxLevel;
+	
 	static
 	{
-		System.out.println("static block-1");
+		System.out.println("Intializing Game settings");
+		maxLevel=50;
 	}
-	static
+	void showLevelInfo()
 	{
-		System.out.println("static block-2");
+		System.out.println("Game has "+maxLevel+" levels");
 	}
 }
-
 public class StaticOnBlock {
 
 	public static void main(String[] args) {
-		StaticBlockDemo obj=new StaticBlockDemo();
-		obj.display();
-
+		Game game=new Game();
+		game.showLevelInfo();
 	}
 
 }

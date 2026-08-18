@@ -14,7 +14,7 @@ public class TypeCastingDemo {
 		
 		double discount=10.75;
 		int roundeddiscount = (int) discount;
-		
+		System.out.println(roundeddiscount);
 	
 		double finalAmount = totalprice-roundeddiscount;
 		System.out.println("Final price after narrowing "+roundeddiscount);
